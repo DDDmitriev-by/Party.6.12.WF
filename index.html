@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Новогодняя вечеринка «Старые фильмы о главном» — Wood and Fire</title>
+  <style>
+    :root {
+      --bg: #0f0f13;
+      --panel: #17171d;
+      --accent: #e2a23b;
+      --muted: #a7abb6;
+      --text: #f4f5f7;
+      --card: #121217;
+      --chip: #1e1e25;
+      --ok: #2ecc71;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: radial-gradient(1000px 700px at 20% 0%, #1a1d27, #0c0d10), var(--bg); color: var(--text); font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Arial,sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 28px 20px 80px; }
+    header.hero {
+      position: relative; overflow: hidden; border-radius: 24px;
+      background: linear-gradient(135deg, rgba(226,162,59,.15), rgba(255,255,255,.03));
+      border: 1px solid rgba(255,255,255,.08);
+      padding: 28px;
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.45);
+    }
+    header.hero img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; background: var(--chip); color: #fff; font-weight: 600; letter-spacing:.2px; }
+    .title { font-size: clamp(28px, 4vw, 44px); line-height: 1.05; margin: 10px 0 8px; }
+    .subtitle { font-size: 16px; color: var(--muted); }
+    .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .meta .pill { background: var(--chip); padding: 10px 14px; border-radius: 10px; display: inline-flex; gap: 10px; align-items: center; }
+    .meta svg { width: 18px; height: 18px; opacity: .9; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 26px; }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(226,162,59,.35); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+    .card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .card .body { padding: 14px 14px 16px; }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    section { margin-top: 42px; }
+    section h2 { font-size: 22px; display:flex; align-items:center; gap:10px; margin:0 0 12px; }
+    section h2 svg { width: 22px; height: 22px; }
+    .note { background: #101017; border: 1px dashed rgba(255,255,255,.12); border-radius: 14px; padding: 12px 14px; color: var(--muted); }
+    .games { display: grid; gap: 10px; }
+    .game { background: var(--card); border: 1px solid rgba(255,255,255,.06); border-radius: 12px; padding: 14px; }
+    .footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+    .contact { background: linear-gradient(135deg, rgba(226,162,59,.16), rgba(255,255,255,.02)); border: 1px solid rgba(226,162,59,.32); border-radius: 16px; padding: 18px; margin-top: 12px; }
+    .end-phrase { font-weight: 700; color: #fff; font-size: 18px; }
+    .kicker { color: var(--muted); margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <span class="badge">
+          <!-- film icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <path d="M7 3v18M17 3v18M3 7h18M3 17h18"></path>
+          </svg>
+          Новогодняя вечеринка
+        </span>
+        <h1 class="title">«Старые фильмы о главном»</h1>
+        <p class="subtitle">Ночь ностальгии, музыки и чудес в стиле любимой советской киноклассики.</p>
+        <div class="meta">
+          <span class="pill">
+            <!-- calendar -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            6 декабря
+          </span>
+          <span class="pill">
+            <!-- map pin -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 1 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Ресторан «Wood and Fire»
+          </span>
+        </div>
+      </div>
+      <img src="01_concept.jpg" alt="Концепция — Старые фильмы о главном" />
+    </header>
+
+    <!-- Program Grid -->
+    <section>
+      <h2>
+        <!-- clapperboard -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 4 16 3-1 12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L4 4Z"/><path d="M8 6.5 9.5 9M14 7.5 15.5 10M11 7l1.5 2.5"/></svg>
+        Программа вечера
+      </h2>
+      <div class="grid">
+        <article class="card">
+          <img src="02_host.png" alt="Ведущий — Шурик" />
+          <div class="body">
+            <h3>Ведущий — Шурик</h3>
+            <p>Лёгкая ирония, большие интерактивы и живое общение со всеми гостями.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="03_animators.jpg" alt="Аниматоры: Самогонщик Бывалый и Иван Грозный" />
+          <div class="body">
+            <h3>Аниматоры</h3>
+            <p>Самогонщик Бывалый и Иван Грозный — фирменные образы, юмор и фотоконтент на память.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="04_fireworks.jpg" alt="Фейерверк-фонтаны" />
+          <div class="body">
+            <h3>Праздничные фонтан‑фейерверки</h3>
+            <p>Загадаем желания под искрящиеся огни за окном.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="05_buffet.jpg" alt="Фуршет от самогонщика" />
+          <div class="body">
+            <h3>Фуршет от самогонщика</h3>
+            <p>Авторские настойки и посуда в стилистике образа — аппетитный акцент вечера.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="06_vip_guest.jpg" alt="Танцевальное шоу «Vip‑гость»" />
+          <div class="body">
+            <h3>«Vip‑гость» — танцевальное шоу</h3>
+            <p>Станцуем вместе под хиты из любимых фильмов.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="07_magician.jpg" alt="Фокусник Эрнест" />
+          <div class="body">
+            <h3>Фокусник Эрнест</h3>
+            <p>Иллюзии и вау‑эффект — магия, которая случится прямо на ваших глазах.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="08_band.jpg" alt="Кавер‑группа Мята" />
+          <div class="body">
+            <h3>Кавер‑группа «Мята»</h3>
+            <p>Споём «про зайцев» и другие хиты кино вместе с драйвовой группой.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="09_ded_moroz.jpg" alt="Дед Мороз и Снегурочка" />
+          <div class="body">
+            <h3>Дед Мороз и Снегурочка</h3>
+            <p>Тёплые поздравления и волшебные фото на память.</p>
+          </div>
+        </article>
+      </div>
+      <p class="kicker note">Концепция вечера вдохновлена советской киноклассикой и атмосферой новогодней ночи: мандарины, шутки и добрые чудеса.</p>
+    </section>
+
+    <!-- Host Games -->
+    <section>
+      <h2>
+        <!-- gamepad icon -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 12h12"/><path d="M7 21l3-3h4l3 3"/><circle cx="9" cy="10" r="1.5"/><circle cx="15" cy="10" r="1.5"/></svg>
+        Игры ведущего
+      </h2>
+      <div class="games">
+        <div class="game">
+          <strong>1. «Продуктовый набор».</strong>
+          <div>В закрытой коробке — 10 предметов. Ведущий по очереди вытаскивает их, гости задают вопросы «да/нет». Кто угадает — забирает приз (горошек, «шуба», мандарины, шоколад и т.д.).</div>
+        </div>
+        <div class="game">
+          <strong>2. «Закончи фразу».</strong>
+          <div>Ведущий начинает культовые цитаты, столики по очереди заканчивают: «Наши люди… в булочную на такси… не ездят», «Я не трус… но я боюсь» и другие.</div>
+        </div>
+        <div class="game">
+          <strong>3. «План вечера».</strong>
+          <div>Главная героиня вместе с ведущим планирует, как лучше провести вечер. Гости угадывают её ответы — интрига и смех обеспечены.</div>
+        </div>
+        <div class="game">
+          <strong>4. «Конкурс костюмов».</strong>
+          <div>Защищаем и хвалим образы гостей из фильмов — дефиле, шутки и аплодисменты.</div>
+        </div>
+        <div class="game">
+          <strong>5. «Художественная самодеятельность».</strong>
+          <div>Гости исполняют песни из кино под минус — стараемся передать образ и настроение («Где‑то на белом свете», «Вдруг как в сказке»...).</div>
+        </div>
+        <div class="game">
+          <strong>6. «Допойка».</strong>
+          <div>Команды поют припевы известных кинопесен. Кто громче и дружнее — получает аплодисменты и призы.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer / Contacts -->
+    <section class="footer">
+      <div class="end-phrase">Место встречи изменить нельзя</div>
+      <div class="contact">
+        <div><strong>Ресторан «Wood and Fire»</strong></div>
+        <div>Адрес: ул. Франциска Скорины 1, Минск, Минская область, Беларусь</div>
+        <div>Телефон: <a href="tel:+375296188355">+375 29 618‑83‑55</a></div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
